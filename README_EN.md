@@ -1,4 +1,4 @@
-# Godot Offline Documentation Query Service
+# Godot Offline Documentation Query Service (godot-docs-mcp)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -42,7 +42,7 @@ A locally deployed Godot documentation query tool that provides accurate documen
 ```bash
 # 1. Clone the project
 git clone <repository-url>
-cd godot_doc_query
+cd godot-docs-mcp
 
 # 2. Install dependencies
 pip install -e .
@@ -117,7 +117,7 @@ export GODOT_INDEX_PATH="/path/to/index"
       "command": "uv",
       "args": [
         "--directory",
-        "D:\\path\\to\\godot_doc_query",
+        "D:\\path\\to\\godot-docs-mcp",
         "run",
         "src/server.py"
       ],
@@ -266,7 +266,7 @@ According to Godot documentation, there are several ways to create a timer:
 ## 📁 Project Structure
 
 ```
-godot_doc_query/
+godot-docs-mcp/
 ├── pyproject.toml          # Project configuration file
 ├── README.md               # Usage guide (Chinese)
 ├── README_EN.md            # Usage guide (English)

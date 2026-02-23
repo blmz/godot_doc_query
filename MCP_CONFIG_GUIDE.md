@@ -12,11 +12,11 @@
 ```json
 {
   "cline_mcp_servers": {
-    "godot-offline": {
+    "godot-docs-mcp": {
       "command": "python",
-      "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"],
+      "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"],
       "env": {
-        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot_doc_query/godot-docs-html-master"
+        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot-docs-mcp/godot-docs-html-master"
       }
     }
   }
@@ -30,11 +30,11 @@
 ```json
 {
   "mcpServers": {
-    "godot-offline": {
+    "godot-docs-mcp": {
       "command": "python",
-      "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"],
+      "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"],
       "env": {
-        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot_doc_query/godot-docs-html-master"
+        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot-docs-mcp/godot-docs-html-master"
       }
     }
   }
@@ -46,11 +46,11 @@
 ```json
 {
   "mcpServers": {
-    "godot-offline": {
+    "godot-docs-mcp": {
       "command": "uv",
       "args": [
         "--directory",
-        "e:/MyCode/Python/godot_doc_query",
+        "e:/MyCode/Python/godot-docs-mcp",
         "run",
         "src/server.py"
       ]
@@ -69,11 +69,11 @@
 {
   "mcp": {
     "servers": {
-      "godot-offline": {
+      "godot-docs-mcp": {
         "command": "python",
-        "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"],
+        "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"],
         "env": {
-          "GODOT_DOCS_PATH": "e:/MyCode/Python/godot_doc_query/godot-docs-html-master"
+          "GODOT_DOCS_PATH": "e:/MyCode/Python/godot-docs-mcp/godot-docs-html-master"
         }
       }
     }
@@ -87,9 +87,9 @@
 {
   "mcp": {
     "servers": {
-      "godot-offline": {
+      "godot-docs-mcp": {
         "command": "C:\\Python313\\python.exe",
-        "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"]
+        "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"]
       }
     }
   }
@@ -110,11 +110,11 @@
 ```json
 {
   "mcpServers": {
-    "godot-offline": {
+    "godot-docs-mcp": {
       "command": "python",
-      "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"],
+      "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"],
       "env": {
-        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot_doc_query/godot-docs-html-master"
+        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot-docs-mcp/godot-docs-html-master"
       }
     }
   }
@@ -128,11 +128,11 @@
 ```json
 {
   "qwen.mcpServers": {
-    "godot-offline": {
+    "godot-docs-mcp": {
       "command": "python",
-      "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"],
+      "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"],
       "env": {
-        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot_doc_query/godot-docs-html-master"
+        "GODOT_DOCS_PATH": "e:/MyCode/Python/godot-docs-mcp/godot-docs-html-master"
       }
     }
   }
@@ -147,7 +147,7 @@
 
 1. 重启 VS Code
 2. 打开 Cline 聊天窗口
-3. 输入：`@godot-offline 搜索 Timer 类`
+3. 输入：`@godot-docs-mcp 搜索 Timer 类`
 4. 或输入：`请搜索 Godot Timer 相关的文档`
 
 ### 在 Claude Code 中验证
@@ -171,7 +171,7 @@ claude
 
 确保已安装依赖：
 ```bash
-cd e:/MyCode/Python/godot_doc_query
+cd e:/MyCode/Python/godot-docs-mcp
 pip install -e .
 ```
 
@@ -193,9 +193,9 @@ pip install -e .
 ```json
 {
   "mcpServers": {
-    "godot-offline": {
-      "command": "e:/MyCode/Python/godot_doc_query/.venv/Scripts/python.exe",
-      "args": ["e:/MyCode/Python/godot_doc_query/src/server.py"]
+    "godot-docs-mcp": {
+      "command": "e:/MyCode/Python/godot-docs-mcp/.venv/Scripts/python.exe",
+      "args": ["e:/MyCode/Python/godot-docs-mcp/src/server.py"]
     }
   }
 }

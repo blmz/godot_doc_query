@@ -1,4 +1,4 @@
-# Godot 离线文档查询服务
+# Godot 离线文档查询服务 (godot-docs-mcp)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -42,7 +42,7 @@
 ```bash
 # 1. 克隆项目
 git clone <repository-url>
-cd godot_doc_query
+cd godot-docs-mcp
 
 # 2. 安装依赖
 pip install -e .
@@ -117,7 +117,7 @@ export GODOT_INDEX_PATH="/path/to/index"
       "command": "uv",
       "args": [
         "--directory",
-        "D:\\path\\to\\godot_doc_query",
+        "D:\\path\\to\\godot-docs-mcp",
         "run",
         "src/server.py"
       ],
@@ -266,7 +266,7 @@ AI: [自动执行 search_docs("timer create")]
 ## 📁 项目结构
 
 ```
-godot_doc_query/
+godot-docs-mcp/
 ├── pyproject.toml          # 项目配置文件
 ├── README.md               # 使用说明（中文）
 ├── README_EN.md            # 使用说明（英文）
